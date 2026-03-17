@@ -1,0 +1,132 @@
+.success-page{
+  background:#f8f5f0;
+  padding:4rem 1.5rem 6rem;
+  min-height:70vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.success-card{
+  width:min(760px, 100%);
+  background:#fff;
+  border-radius:22px;
+  box-shadow:0 16px 40px rgba(0,0,0,.10);
+  border:1px solid rgba(0,0,0,.06);
+  padding:2.2rem;
+  text-align:center;
+}
+
+.success-icon{
+  width:78px;
+  height:78px;
+  margin:0 auto 1rem;
+  border-radius:20px;
+  background:linear-gradient(135deg,#b29477,#a38466);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  font-size:1.8rem;
+  box-shadow:0 14px 30px rgba(178,148,119,.35);
+}
+
+.success-card h1{
+  font-family:'Playfair Display',serif;
+  font-size:2.4rem;
+  color:#534d31;
+  margin-bottom:.4rem;
+}
+
+.success-card p{
+  color:#666;
+}
+
+.success-info{
+  margin:1.7rem 0 1.3rem;
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  gap:1rem;
+}
+
+.success-info > div{
+  background:rgba(178,148,119,.10);
+  border-radius:18px;
+  padding:1.1rem;
+}
+
+.success-info span{
+  display:block;
+  color:#666;
+  font-weight:600;
+  margin-bottom:.3rem;
+}
+
+.success-info strong{
+  font-size:1.15rem;
+  color:#534d31;
+}
+
+.success-actions{
+  display:flex;
+  gap:1rem;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-top:1.2rem;
+}
+
+.success-actions a{
+  padding:1rem 1.3rem;
+  border-radius:16px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:.7rem;
+  font-weight:800;
+  transition:.2s;
+}
+
+.success-actions .primary{
+  background:linear-gradient(135deg,#b29477,#a38466);
+  color:#fff;
+}
+.success-actions .primary:hover{
+  transform:translateY(-2px);
+  box-shadow:0 14px 30px rgba(178,148,119,.35);
+}
+
+.success-actions .secondary{
+  background:#fff;
+  border:2px solid #eee;
+  color:#333;
+}
+.success-actions .secondary:hover{
+  border-color:#b29477;
+  transform:translateY(-2px);
+}
+
+.success-mini{
+  margin-top:1.6rem;
+  display:flex;
+  justify-content:center;
+  gap:1rem;
+  flex-wrap:wrap;
+  color:#534d31;
+  font-weight:700;
+}
+
+.success-mini p{
+  display:flex;
+  align-items:center;
+  gap:.55rem;
+  background:#fff;
+  border:1px solid rgba(0,0,0,.06);
+  padding:.65rem .9rem;
+  border-radius:999px;
+}
+
+@media (max-width: 760px){
+  .success-info{
+    grid-template-columns:1fr;
+  }
+}

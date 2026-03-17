@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coleções | Salutiano Joias</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="img/favicon-32x32-removebg-preview.png">
+    
+    <style>
+        /* Estilos específicos para a listagem das 7 coleções */
+        .colecoes-page {
+            padding: 60px 0;
+            background-color: #000; /* Fundo preto para destacar as joias */
+            color: #fff;
+        }
+
+        .colecao-item {
+            max-width: 1000px;
+            margin: 0 auto 100px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .colecao-item:nth-child(even) {
+            direction: rtl;
+        }
+
+        .colecao-item:nth-child(even) .text-content {
+            direction: ltr;
+        }
+
+        .text-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            color: #c69c6d; /* Dourado do seu index */
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        .text-content p {
+            font-family: 'Raleway', sans-serif;
+            line-height: 1.8;
+            color: #ddd;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .conceito-box {
+            border-left: 2px solid #c69c6d;
+            padding-left: 20px;
+            margin-top: 20px;
+        }
+
+        .conceito-box h3 {
+            font-size: 0.9rem;
+            color: #c69c6d;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        .conceito-box p {
+            font-size: 0.85rem;
+            color: #aaa;
+            margin-bottom: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .colecao-item { grid-template-columns: 1fr; text-align: center; margin-bottom: 60px;}
+            .colecao-item:nth-child(even) { direction: ltr; }
+            .text-content h2 { font-size: 2rem; }
+            .conceito-box { border-left: none; border-top: 2px solid #c69c6d; padding: 20px 0 0 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <section class="container">
+            <section class="logo">
+                <h1>Salutiano</h1>
+                <span>Joias</span>
+            </section>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="joias.html">Joias</a>
+                <a href="sobre coleçao..html" class="active">Sobre coleções</a>
+                <a href="colecoes.html">Coleções</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="contato.html">Contato</a>
+                <a href="sobre.html">Sobre Nós</a>
+            </nav>
+
+            <button class="hamburger" aria-label="Abrir menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <section class="header-icons">
+                <a href="#" aria-label="Buscar"><i class="fas fa-search"></i></a>
+                <a href="carrinho.html" class="cart-link" aria-label="Carrinho">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </section>
+        </section>
+    </header>
+
+    <main class="colecoes-page">
+        <section class="section-header">
+            <h2 style="color: #c69c6d;">Nossas Coleções</h2>
+            <p style="color: #888;">A essência da joalheria autoral em 7 expressões únicas</p>
+        </section>
+
+        <article class="colecao-item">
+            <div class="text-content">
+                <h2>VA'A</h2>
+                <p>Uma homenagem à paixão, liberdade e energia do Va'a, a canoa havaiana. Cada peça é uma expressão tangível da conexão profunda com o mar, capturando a essência da liberdade e alegria.</p>
+                <div class="conceito-box">
+                    <h3>Características</h3>
+                    <p><strong>Material:</strong> Prata 950 pela durabilidade e brilho.</p>
+                    <p><strong>Design:</strong> Formas orgânicas e fluidas inspiradas nas ondas.</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="colecao-item">
+            <div class="text-content">
+                <h2>DUO</h2>
+                <p>Celebração da dualidade e harmonia entre elementos contrastantes. Captura a essência das interações que enriquecem nossas vidas, usando Ouro 18kt e pedras preciosas.</p>
+                <div class="conceito-box">
+                    <h3>Peças de Destaque</h3>
+                    <p><strong>Anel Tensor:</strong> Ouro 18kt, brilhantes e gota de Turmalina.</p>
+                    <p><strong>Anel Duplo Paralelo:</strong> Simplicidade com Topázio.</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="colecao-item">
+            <div class="text-content">
+                <h2>INFINITY</h2>
+                <p>Inspirada pelo símbolo do infinito, esta coleção captura sentimentos que transcendem o tempo. Lançada em 2019, traz a sofisticação da Prata 950 em designs que evocam a eternidade.</p>
+                <div class="conceito-box">
+                    <h3>Conceito</h3>
+                    <p><strong>Anel Infinito Amor:</strong> Tributo às conexões que duram para sempre com acabamento impecável.</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="colecao-item">
+            <div class="text-content">
+                <h2>COSMOS</h2>
+                <p>Homenagem à beleza e complexidade do universo refletida na singularidade de cada indivíduo. Uma jornada de autoconhecimento esculpida com precisão para refletir seu mapa astral.</p>
+                <div class="conceito-box">
+                    <h3>Personalização</h3>
+                    <p><strong>Pendente Mapa Astral:</strong> Posição dos planetas no momento do nascimento.</p>
+                    <p><strong>Pendente Origem:</strong> Inspirado na numerologia.</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="colecao-item">
+            <div class="text-content">
+                <h2>ELO</h2>
+                <p>Celebração única do amor e compromisso. Cada aliança é uma obra de arte personalizada que captura a essência do relacionamento através de uma jornada colaborativa entre o casal e o artista.</p>
+                <div class="conceito-box">
+                    <h3>Aliança Tríade</h3>
+                    <p>Simboliza os pilares: Amor, Confiança e Respeito, adornados com diamantes brilhantes.</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="colecao-item">
+            <div class="text-content">
+                <h2>URBANA</h2>
+                <p>Homenagem ao indivíduo moderno que vive a energia das cidades. Design minimalista com frisos emborrachados de alta resistência, permitindo o uso contínuo em qualquer ocasião.</p>
+                <div class="conceito-box">
+                    <h3>Versatilidade</h3>
+                    <p>Peças unissex resistentes ao banho, lazer e esportes aquáticos.</p>
+                </div>
+            </div>
+        </article>
+
+        <article class="colecao-item">
+            <div class="text-content">
+                <h2>FÓSSIL</h2>
+                <p>Homenagem à história preservada na natureza. Joias em Prata 950 com pedras que contêm inclusões orgânicas e dendritas, evocando paisagens milenares únicas.</p>
+                <div class="conceito-box">
+                    <h3>Exclusividade</h3>
+                    <p><strong>Anel Paisagem Eterna:</strong> Cada pedra é única, criando uma verdadeira obra de arte natural.</p>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="main-footer">
+        <section class="footer-top">
+            <section class="footer-column">
+                <h3>INFORMAÇÕES</h3>
+                <ul>
+                    <li><a href="#">Sobre Nós</a></li>
+                    <li><a href="#">Nossas Lojas</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-column">
+                <h3>ATENDIMENTO</h3>
+                <ul>
+                    <li><a href="#">Dúvidas Frequentes</a></li>
+                    <li><a href="#">Trocas e Devoluções</a></li>
+                    <li><a href="#">Formas de Pagamento</a></li>
+                    <li><a href="#">Entrega e Frete</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-column">
+                <h3>CONTATO</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> (11) 4004-2020</li>
+                    <li><i class="fas fa-envelope"></i> contato@luxjoias.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Av. Paulista, 1000 - São Paulo</li>
+                </ul>
+            </section>
+
+            <section class="footer-column">
+                <h3>REDES SOCIAIS</h3>
+                <section class="social-icons">
+                    <a href="https://www.instagram.com/abnersalutianojoias/ " target="_blank" rel="external"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/abnersalutianojoias/" target="_blank" rel="external"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="https://www.youtube.com/@abnersalutiano49" target="_blank" rel="external"><i class="fab fa-youtube"></i></a>
+                </section>
+            </section>
+        </section>
+
+        <section class="footer-bottom">
+            <p>© 2025 Salutiano Joias. Todos os direitos reservados.</p>
+            <section class="payment-methods">
+                <img src="img/visa%20cartao.png" alt="Visa">
+                <img src="img/mastercard%20cartao.png" alt="Mastercard">
+                <img src="img/elo%20cartao.png" alt="elo">
+                <img src="img/logo%20pix.png" alt="Pix">
+            </section>
+        </section>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <a href="https://api.whatsapp.com/send?phone=5521981389626" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+</html>

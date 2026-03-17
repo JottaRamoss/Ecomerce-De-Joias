@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho de Compras - Salutiano Joias</title>
+
+    <link rel="stylesheet" href="css/carrinho.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="img/favicon-32x32-removebg-preview.png">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <section class="container">
+            <section class="logo">
+                <h1>Salutiano</h1>
+                <span>Joias</span>
+            </section>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="joias.html">Joias</a>
+                <a href="colecoes.html">Coleções</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="contato.html">Contato</a>
+                <a href="sobre.html">Sobre Nós</a>
+            </nav>
+
+            <button class="hamburger" aria-label="Abrir menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- ✅ ÍCONES PADRONIZADOS (igual index) -->
+            <section class="header-icons">
+                <a href="#" aria-label="Buscar"><i class="fas fa-search"></i></a>
+
+                <a href="carrinho.html" class="cart-link active" aria-label="Carrinho">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </section>
+        </section>
+    </header>
+
+    <!-- Página do Carrinho -->
+    <main class="cart-page">
+        <section class="cart-container">
+            <h1><i class="fas fa-shopping-bag"></i> Seu Carrinho</h1>
+
+            <div class="cart-content">
+                <!-- Itens do Carrinho -->
+                <div class="cart-items" id="cartItems">
+                    <!-- Itens serão carregados dinamicamente pelo JavaScript -->
+                </div>
+
+                <!-- Resumo do Pedido -->
+                <div class="cart-summary">
+                    <h2>Resumo do Pedido</h2>
+
+                    <div class="free-shipping-message" id="freeShippingMsg">
+                        <i class="fas fa-truck"></i>
+                        <span>Faltam R$ 0,00 para frete grátis!</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span class="cart-subtotal">R$ 0,00</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Frete</span>
+                        <span class="cart-shipping">R$ 29,90</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Desconto</span>
+                        <span class="cart-discount">R$ 0,00</span>
+                    </div>
+
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span class="cart-total">R$ 0,00</span>
+                    </div>
+
+                    <div class="coupon-section">
+                        <h3>Cupom de Desconto</h3>
+                        <div class="coupon-input">
+                            <input type="text" placeholder="Digite seu cupom" id="couponCode">
+                            <button class="apply-coupon" type="button">Aplicar</button>
+                        </div>
+                        <p class="coupon-hint">Cupons disponíveis: SALUTIANO10, PRIMEIRACOMPRA</p>
+                    </div>
+
+                    <button class="checkout-btn" id="checkoutBtn" type="button">
+                        <i class="fas fa-lock"></i> FINALIZAR COMPRA
+                    </button>
+
+                    <a href="joias.html" class="continue-shopping">
+                        <i class="fas fa-arrow-left"></i> Continuar Comprando
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <section class="newsletter-content">
+            <h2>ASSINE NOSSA NEWSLETTER</h2>
+            <p>Receba lançamentos exclusivos e convites para eventos</p>
+            <form>
+                <input type="email" placeholder="Seu melhor e-mail">
+                <button type="submit">ASSINAR</button>
+            </form>
+        </section>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <section class="footer-top">
+            <section class="footer-column">
+                <h3>INFORMAÇÕES</h3>
+                <ul>
+                    <li><a href="#">Sobre Nós</a></li>
+                    <li><a href="#">Nossas Lojas</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-column">
+                <h3>ATENDIMENTO</h3>
+                <ul>
+                    <li><a href="#">Dúvidas Frequentes</a></li>
+                    <li><a href="#">Trocas e Devoluções</a></li>
+                    <li><a href="#">Formas de Pagamento</a></li>
+                    <li><a href="#">Entrega e Frete</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-column">
+                <h3>CONTATO</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> (11) 4004-2020</li>
+                    <li><i class="fas fa-envelope"></i> contato@luxjoias.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Av. Paulista, 1000 - São Paulo</li>
+                </ul>
+            </section>
+
+            <section class="footer-column">
+                <h3>REDES SOCIAIS</h3>
+                <section class="social-icons">
+                    <a href="https://www.instagram.com/abnersalutianojoias/ " target="_blank" rel="external"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/abnersalutianojoias/" target="_blank" rel="external"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="https://www.youtube.com/@abnersalutiano49" target="_blank" rel="external"><i class="fab fa-youtube"></i></a>
+                </section>
+            </section>
+        </section>
+
+        <section class="footer-bottom">
+            <p>© 2025 Salutiano Joias. Todos os direitos reservados.</p>
+            <section class="payment-methods">
+                <img src="img/visa%20cartao.png" alt="Visa">
+                <img src="img/mastercard%20cartao.png" alt="Mastercard">
+                <img src="img/elo%20cartao.png" alt="elo">
+                <img src="img/logo%20pix.png" alt="Pix">
+            </section>
+        </section>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://api.whatsapp.com/send?phone=5521981389626" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    <script src="js/cart.js"></script>
+
+</body>
+</html>

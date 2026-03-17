@@ -1,0 +1,147 @@
+.orders-page{
+  background:#f8f5f0;
+  padding:3rem 1.5rem 6rem;
+  min-height:70vh;
+}
+
+.orders-wrap{
+  max-width:1100px;
+  margin:0 auto;
+}
+
+.orders-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:1rem;
+  margin-bottom:1.6rem;
+}
+
+.orders-header h1{
+  font-family:'Playfair Display',serif;
+  font-size:2.5rem;
+  color:#534d31;
+}
+.orders-header p{color:#666;margin-top:.4rem;}
+
+.clear-orders{
+  background:#fff;
+  border:2px solid #eee;
+  border-radius:16px;
+  padding:.9rem 1.2rem;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:.7rem;
+  transition:.2s;
+  font-weight:800;
+}
+.clear-orders:hover{
+  border-color:#b29477;
+  transform:translateY(-2px);
+}
+
+.orders-list{
+  display:grid;
+  gap:1.2rem;
+}
+
+.order-card{
+  background:#fff;
+  border:1px solid rgba(0,0,0,.06);
+  border-radius:18px;
+  box-shadow:0 12px 30px rgba(0,0,0,.06);
+  padding:1.4rem;
+}
+
+.order-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:1rem;
+  margin-bottom:1rem;
+}
+
+.order-number{
+  font-weight:900;
+  color:#534d31;
+}
+
+.order-meta{
+  color:#666;
+  font-size:.95rem;
+  margin-top:.35rem;
+}
+
+.order-status{
+  padding:.55rem .9rem;
+  border-radius:999px;
+  font-weight:900;
+  font-size:.85rem;
+  background:rgba(178,148,119,.14);
+  color:#534d31;
+}
+
+.order-items{
+  display:flex;
+  flex-direction:column;
+  gap:.8rem;
+  margin-top:.8rem;
+}
+
+.order-item{
+  display:flex;
+  align-items:center;
+  gap:.9rem;
+  border:1px solid rgba(0,0,0,.06);
+  border-radius:14px;
+  padding:.75rem;
+}
+
+.order-item img{
+  width:56px;
+  height:56px;
+  border-radius:12px;
+  object-fit:cover;
+}
+
+.order-item strong{
+  font-size:.95rem;
+}
+.order-item span{
+  color:#777;
+  font-size:.9rem;
+}
+
+.order-total{
+  margin-top:1rem;
+  display:flex;
+  justify-content:space-between;
+  border-top:1px solid rgba(0,0,0,.06);
+  padding-top:1rem;
+  font-weight:900;
+  color:#b29477;
+  font-size:1.15rem;
+}
+
+.empty-orders{
+  background:#fff;
+  border:1px solid rgba(0,0,0,.06);
+  border-radius:18px;
+  padding:2rem;
+  text-align:center;
+  color:#666;
+}
+
+.empty-orders i{
+  font-size:2.2rem;
+  color:#b29477;
+  margin-bottom:.8rem;
+}
+
+@media(max-width:768px){
+  .orders-header{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+}

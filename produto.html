@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salutiano Joias | Detalhes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        .product-detail-section { padding: 60px 0; background: #fff; min-height: 80vh; }
+        .product-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
+        .product-images img { width: 100%; border-radius: 4px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .product-info h1 { font-family: 'Playfair Display', serif; font-size: 2.8rem; margin-bottom: 15px; color: #222; }
+        .product-price { font-size: 2rem; color: #b29477; font-weight: 700; margin-bottom: 25px; }
+        .product-description { color: #666; line-height: 1.8; margin-bottom: 30px; font-size: 1.1rem; }
+        .selector-group { margin-bottom: 30px; }
+        .selector-label { display: block; font-weight: 600; margin-bottom: 15px; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; }
+        .size-options { display: flex; gap: 10px; flex-wrap: wrap; }
+        .size-btn { border: 1px solid #ddd; background: #fff; padding: 12px 18px; cursor: pointer; transition: 0.3s; min-width: 55px; }
+        .size-btn.active { border-color: #b29477; background: #b29477; color: #fff; }
+        .btn-add-cart { width: 100%; padding: 20px; background: #333; color: #fff; border: none; font-weight: 700; text-transform: uppercase; cursor: pointer; transition: 0.3s; }
+        .btn-add-cart:hover { background: #000; }
+        @media (max-width: 768px) { .product-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <section class="container">
+            <div class="logo">
+                <h1>Salutiano</h1>
+                <span>Joias</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="joias.html">Joias</a>
+                <a href="sobre coleçao..html">Sobre coleções</a>
+                <a href="contato.html">Contato</a>
+            </nav>
+        </section>
+    </header>
+
+    <main class="product-detail-section">
+        <div class="container product-grid" id="product-root"></div>
+    </main>
+
+    <script src="js/joias.js"></script>
+    <script src="js/cart.js"></script> 
+    <script src="js/script.js"></script>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const params = new URLSearchParams(window.location.search);
+        const productId = params.get('id');
+        const product = PRODUCTS.find(p => p.id === productId);
+
+        if (!product) {
+            document.getElementById('product-root').innerHTML = "<h2>Produto não encontrado</h2>";
+            return;
+        }
+
+        let sizes = product.category === 'aneis' ? [12,14,16,18,20,22] : (product.category === 'colares' ? ['40cm','45cm','50cm'] : []);
+        let selectedSize = "";
+
+        // Renderiza o Produto
+        document.getElementById('product-root').innerHTML = `
+            <div class="product-images"><img src="${product.image}" alt="${product.name}"></div>
+            <div class="product-info">
+                <h1>${product.name}</h1>
+                <div class="product-price">R$ ${product.price.toLocaleString('pt-BR', {minimumFractionDigits: 2})}</div>
+                <p class="product-description">${product.desc}</p>
+                ${sizes.length > 0 ? `
+                    <div class="selector-group">
+                        <span class="selector-label">Selecione o Tamanho</span>
+                        <div class="size-options" id="size-container">${sizes.map(s => `<button class="size-btn">${s}</button>`).join('')}</div>
+                    </div>
+                ` : ''}
+                <button class="btn-add-cart" id="main-buy-btn">ADICIONAR À SACOLA</button>
+            </div>
+        `;
+
+        // Seleção de tamanho
+        document.querySelectorAll('.size-btn').forEach(btn => {
+            btn.onclick = () => {
+                document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                selectedSize = btn.innerText;
+            };
+        });
+
+        // Ação de Compra
+        document.getElementById('main-buy-btn').onclick = function() {
+            if (sizes.length > 0 && !selectedSize) {
+                this.innerText = "ESCOLHA O TAMANHO";
+                setTimeout(() => { this.innerText = "ADICIONAR À SACOLA"; }, 2000);
+                return;
+            }
+
+            // OBJETO DO PRODUTO (Certifique-se que os nomes batem com o que seu carrinho usa)
+            const itemParaAdicionar = {
+                id: product.id,
+                name: product.name,
+                price: parseFloat(product.price),
+                image: product.image,
+                size: selectedSize,
+                quantity: 1
+            };
+
+            // SALVANDO EM MÚLTIPLAS CHAVES PARA GARANTIR
+            const chavesCarrinho = ['cartItems', 'carrinho', 'salutiano-cart'];
+            
+            chavesCarrinho.forEach(chave => {
+                let cart = JSON.parse(localStorage.getItem(chave)) || [];
+                const index = cart.findIndex(item => item.id === product.id && item.size === selectedSize);
+                
+                if (index > -1) {
+                    cart[index].quantity += 1;
+                } else {
+                    cart.push(itemParaAdicionar);
+                }
+                localStorage.setItem(chave, JSON.stringify(cart));
+            });
+
+            // REDIRECIONAMENTO
+            // Se o seu carrinho é uma página separada, mude para "carrinho.html"
+            // Se for na mesma página (lateral), deixamos "index.html?openCart=true"
+            window.location.href = "index.html?cart=open"; 
+        };
+    });
+</script>
+</body>
+</html>

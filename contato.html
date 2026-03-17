@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contato - Salutiano Joias</title>
+
+  <!-- ✅ No seu projeto os css estão na raiz -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contato.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="icon" href="img/favicon-32x32-removebg-preview.png">
+</head>
+
+<body>
+
+<header class="main-header">
+  <section class="container">
+    <section class="logo">
+      <h1>Salutiano</h1>
+      <span>Joias</span>
+    </section>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="joias.html">Joias</a>
+      <a href="sobre coleçao..html">Sobre coleções</a>
+      <a href="colecoes.html">Coleções</a>
+      <a href="cursos.html">Cursos</a>
+      <a href="contato.html" class="active">Contato</a>
+      <a href="sobre.html">Sobre Nós</a>
+    </nav>
+
+    <button class="hamburger" aria-label="Abrir menu">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+
+    <section class="header-icons">
+      <a href="#" aria-label="Buscar"><i class="fas fa-search"></i></a>
+      <a href="carrinho.html" class="cart-link" aria-label="Carrinho">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-count">0</span>
+      </a>
+    </section>
+  </section>
+</header>
+
+<main class="contact-page">
+
+  <!-- HERO -->
+  <section class="contact-hero">
+    <div class="contact-hero-wrap">
+      <div class="hero-left">
+        <span class="hero-pill"><i class="fas fa-headset"></i> Atendimento premium</span>
+
+        <h1>Fale com a Salutiano</h1>
+        <p>
+          Precisa de ajuda com pedidos, cursos, coleções ou encomendas?  
+          Nosso atendimento é rápido e humanizado.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#form" class="hero-btn primary">
+            <i class="fas fa-paper-plane"></i> Enviar mensagem
+          </a>
+
+          <button id="btnWhatsHero" class="hero-btn secondary" type="button">
+            <i class="fab fa-whatsapp"></i> WhatsApp direto
+          </button>
+        </div>
+
+        <div class="hero-cards">
+          <article class="mini-card">
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong>Horário</strong>
+              <span>Seg a Sex • 9h às 18h</span>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <i class="fas fa-shield-heart"></i>
+            <div>
+              <strong>Garantia</strong>
+              <span>Qualidade e segurança</span>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <i class="fas fa-location-dot"></i>
+            <div>
+              <strong>Local</strong>
+              <span>Ipanema • RJ</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-panel">
+          <h3>Respostas rápidas</h3>
+          <p>Selecione um assunto e abra o WhatsApp com mensagem pronta.</p>
+
+          <div class="quick-grid">
+            <button class="quick-btn" data-quick="pedido" type="button">
+              <i class="fas fa-box"></i> Pedido
+            </button>
+
+            <button class="quick-btn" data-quick="joias" type="button">
+              <i class="fas fa-gem"></i> Joias
+            </button>
+
+            <button class="quick-btn" data-quick="curso" type="button">
+              <i class="fas fa-graduation-cap"></i> Cursos
+            </button>
+
+            <button class="quick-btn" data-quick="encomenda" type="button">
+              <i class="fas fa-ring"></i> Encomenda
+            </button>
+          </div>
+
+          <small class="panel-note">
+            <i class="fas fa-lock"></i> Seus dados são usados apenas para atendimento.
+          </small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <section class="contact-content">
+    <div class="contact-wrap">
+
+      <!-- COLUNA ESQUERDA -->
+      <section class="contact-left">
+
+        <div class="info-card">
+          <h2>Informações</h2>
+          <p>Você pode falar conosco pelos canais abaixo:</p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <strong>Telefone</strong>
+                <span>(11) 4004-2020</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <strong>E-mail</strong>
+                <span>contato@salutianojoias.com</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fas fa-location-dot"></i>
+              <div>
+                <strong>Endereço</strong>
+                <span>Av. Paulista, 1000 - São Paulo</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a class="social" href="https://www.instagram.com/abnersalutianojoias/" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a class="social" href="https://www.facebook.com/abnersalutianojoias/" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a class="social" href="https://www.youtube.com/@abnersalutiano49" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <h3>Onde estamos</h3>
+          <div class="map-box">
+            <iframe
+              title="Mapa Salutiano"
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3673.01171634934!2d-43.193078423741326!3d-22.98659664073001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9bd53ceb26930f%3A0x3eb1b265560b47b!2sR.%20Francisco%20Otaviano%2C%2042%20-%20Copacabana%2C%20Rio%20de%20Janeiro%20-%20RJ%2C%2022080-041!5e0!3m2!1spt-BR!2sbr!4v1768965915599!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- COLUNA DIREITA -->
+      <section class="contact-right" id="form">
+
+        <div class="form-card">
+          <h2>Envie sua mensagem</h2>
+          <p>Preencha o formulário e retornaremos o mais rápido possível.</p>
+
+          <form id="contactForm">
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Nome</label>
+                <input id="name" type="text" placeholder="Seu nome completo" required>
+              </div>
+
+              <div class="field">
+                <label for="phone">WhatsApp</label>
+                <input id="phone" type="tel" placeholder="(DD) 9xxxx-xxxx" required>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input id="email" type="email" placeholder="seuemail@exemplo.com" required>
+            </div>
+
+            <div class="field">
+              <label for="subject">Assunto</label>
+              <select id="subject" required>
+                <option value="">Selecione...</option>
+                <option value="Pedido">Pedido</option>
+                <option value="Joias">Joias</option>
+                <option value="Cursos">Cursos</option>
+                <option value="Encomenda">Encomenda personalizada</option>
+                <option value="Outros">Outros</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Mensagem</label>
+              <textarea id="message" rows="5" placeholder="Digite sua mensagem..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-send">
+                <i class="fas fa-paper-plane"></i> Enviar para WhatsApp
+              </button>
+
+              <button type="button" id="btnClear" class="btn-clear">
+                Limpar
+              </button>
+            </div>
+
+            <div class="form-success" id="formSuccess" aria-live="polite">
+              <i class="fas fa-circle-check"></i>
+              Mensagem pronta! Abrindo WhatsApp...
+            </div>
+          </form>
+        </div>
+
+      </section>
+
+    </div>
+  </section>
+
+</main>
+
+<a href="https://api.whatsapp.com/send?phone=5521981389626" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script src="js/script.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/contato.js"></script>
+</body>
+</html>

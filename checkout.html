@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout - Salutiano Joias</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/checkout.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="icon" href="img/favicon-32x32-removebg-preview.png">
+  
+  <script src="https://sdk.mercadopago.com/js/v2"></script>
+</head>
+<body>
+
+<header class="main-header">
+  <section class="container">
+    <section class="logo">
+      <h1>Salutiano</h1>
+      <span>Joias</span>
+    </section>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="joias.html">Joias</a>
+      <a href="colecoes.html">Coleções</a>
+      <a href="cursos.html">Cursos</a>
+      <a href="contato.html">Contato</a>
+      <a href="sobre.html">Sobre Nós</a>
+    </nav>
+
+    <button class="hamburger" aria-label="Abrir menu">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+
+    <section class="header-icons">
+      <a href="#" aria-label="Buscar"><i class="fas fa-search"></i></a>
+      <a href="carrinho.html" class="cart-link" aria-label="Carrinho">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-count">0</span>
+      </a>
+    </section>
+  </section>
+</header>
+
+<main class="checkout-page">
+  <section class="checkout-wrap">
+    <header class="checkout-header">
+      <div>
+        <h1>Finalizar Compra</h1>
+        <p>Complete seus dados e finalize o pedido em poucos segundos.</p>
+      </div>
+
+      <a href="carrinho.html" class="back-cart">
+        <i class="fas fa-arrow-left"></i> Voltar ao carrinho
+      </a>
+    </header>
+
+    <section class="checkout-grid" id="checkoutMainContainer">
+      <form class="checkout-card" id="checkoutForm">
+        <h2><i class="fas fa-user"></i> Dados do Cliente</h2>
+
+        <div class="grid-2">
+          <div class="field">
+            <label>Nome completo</label>
+            <input id="name" type="text" placeholder="Ex: Abner Salutiano" required>
+          </div>
+          <div class="field">
+            <label>E-mail (obrigatório para pagamento)</label>
+            <input id="email" type="email" placeholder="seuemail@dominio.com" required>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label>Telefone</label>
+            <input id="phone" type="tel" placeholder="(21) 99999-9999" required>
+          </div>
+          <div class="field">
+            <label>CPF (obrigatório para boleto/cartão)</label>
+            <input id="cpf" type="text" placeholder="000.000.000-00" required>
+          </div>
+        </div>
+
+        <h2><i class="fas fa-map-marker-alt"></i> Endereço de Entrega</h2>
+
+        <div class="grid-2">
+          <div class="field">
+            <label>CEP</label>
+            <input id="cep" type="text" placeholder="00000-000" required>
+          </div>
+          <div class="field">
+            <label>Estado</label>
+            <input id="state" type="text" placeholder="RJ" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Rua / Avenida</label>
+          <input id="address" type="text" placeholder="Av." required>
+        </div>
+
+        <div class="grid-3">
+          <div class="field">
+            <label>Número</label>
+            <input id="number" type="text" placeholder="1000" required>
+          </div>
+          <div class="field">
+            <label>Bairro</label>
+            <input id="neighborhood" type="text" placeholder="Centro" required>
+          </div>
+          <div class="field">
+            <label>Cidade</label>
+            <input id="city" type="text" placeholder="Rio De Janeiro" required>
+          </div>
+        </div>
+
+        <h2><i class="fas fa-credit-card"></i> Escolha como pagar</h2>
+
+        <div class="payment-options">
+          <button type="button" class="pay-btn active" data-payment="pix">
+            <i class="fas fa-qrcode"></i>
+            <span>PIX</span>
+            <small>Aprovação imediata</small>
+          </button>
+
+          <button type="button" class="pay-btn" data-payment="credit">
+            <i class="fas fa-credit-card"></i>
+            <span>Cartão</span>
+            <small>Mercado Pago</small>
+          </button>
+
+          <button type="button" class="pay-btn" data-payment="boleto">
+            <i class="fas fa-barcode"></i>
+            <span>Boleto</span>
+            <small>Processado via MP</small>
+          </button>
+        </div>
+
+        <button id="finishOrderBtn" class="finish-btn" type="submit">
+          <i class="fas fa-lock"></i> Ir para o Pagamento
+        </button>
+
+        <p class="secure-note">
+          <i class="fas fa-shield-alt"></i>
+          Ambiente Criptografado • Checkout Seguro
+        </p>
+      </form>
+
+      <aside class="summary-card">
+        <h2><i class="fas fa-receipt"></i> Resumo</h2>
+
+        <div id="checkoutItems" class="summary-items">
+          </div>
+
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <strong class="checkout-subtotal">R$ 0,00</strong>
+        </div>
+
+        <div class="summary-line">
+          <span>Frete</span>
+          <strong class="checkout-shipping">R$ 0,00</strong>
+        </div>
+
+        <div class="summary-total">
+          <span>Total</span>
+          <strong class="checkout-total">R$ 0,00</strong>
+        </div>
+
+        <div class="summary-badges">
+          <span><i class="fas fa-truck"></i> Envio rápido</span>
+          <span><i class="fas fa-gem"></i> Peças premium</span>
+        </div>
+
+        <a href="pedidos.html" class="see-orders">
+          Ver meus pedidos <i class="fas fa-arrow-right"></i>
+        </a>
+      </aside>
+
+    </section>
+  </section>
+</main>
+
+<a href="https://api.whatsapp.com/send?phone=5521981389626" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script src="js/script.js"></script>
+<script src="js/checkout.js"></script>
+
+</body>
+</html>

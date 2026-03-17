@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Meus Pedidos - Salutiano Joias</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pedidos.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="icon" href="img/favicon-32x32-removebg-preview.png">
+</head>
+<body>
+
+<header class="main-header">
+  <section class="container">
+    <section class="logo">
+      <h1>Salutiano</h1>
+      <span>Joias</span>
+    </section>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="joias.html">Joias</a>
+      <a href="sobre coleçao..html">Sobre coleções</a>
+      <a href="colecoes.html">Coleções</a>
+      <a href="cursos.html">Cursos</a>
+      <a href="contato.html">Contato</a>
+      <a href="sobre.html">Sobre Nós</a>
+    </nav>
+
+    <button class="hamburger" aria-label="Abrir menu">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+
+    <section class="header-icons">
+      <a href="#" aria-label="Buscar"><i class="fas fa-search"></i></a>
+      <a href="carrinho.html" class="cart-link" aria-label="Carrinho">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-count">0</span>
+      </a>
+    </section>
+  </section>
+</header>
+
+<main class="orders-page">
+  <section class="orders-wrap">
+    <header class="orders-header">
+      <div>
+        <h1>Meus Pedidos</h1>
+        <p>Acompanhe seus pedidos feitos no site.</p>
+      </div>
+
+      <button id="clearOrders" class="clear-orders" type="button">
+        <i class="fas fa-trash"></i> Limpar histórico
+      </button>
+    </header>
+
+    <section id="ordersList" class="orders-list">
+      <!-- Render via JS -->
+    </section>
+  </section>
+</main>
+
+<a href="https://api.whatsapp.com/send?phone=5521981389626" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script src="js/script.js"></script>
+<script src="js/pedidos.js"></script>
+</body>
+</html>

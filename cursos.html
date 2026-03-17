@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cursos - Salutiano Joias</title>
+
+  <!-- ✅ NO SEU PROJETO OS CSS ESTÃO NA RAIZ -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/curso.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="icon" href="img/favicon-32x32-removebg-preview.png">
+</head>
+
+<body>
+
+<header class="main-header">
+  <section class="container">
+    <section class="logo">
+      <h1>Salutiano</h1>
+      <span>Joias</span>
+    </section>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="joias.html">Joias</a>
+      <a href="sobre coleçao..html">Sobre coleções</a>
+      <a href="colecoes.html">Coleções</a>
+      <a href="cursos.html" class="active">Cursos</a>
+      <a href="contato.html">Contato</a>
+      <a href="sobre.html">Sobre Nós</a>
+    </nav>
+
+    <button class="hamburger" aria-label="Abrir menu">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+
+    <section class="header-icons">
+      <a href="#" aria-label="Buscar"><i class="fas fa-search"></i></a>
+      <a href="carrinho.html" class="cart-link" aria-label="Carrinho">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-count">0</span>
+      </a>
+    </section>
+  </section>
+</header>
+
+<main class="courses-page">
+
+  <!-- HERO -->
+  <section class="courses-hero">
+    <div class="courses-hero-wrap">
+      <div class="hero-left">
+        <span class="hero-pill"><i class="fas fa-gem"></i> Formação premium em joalheria</span>
+
+        <h1>Aprenda a criar joias autorais<br/> com técnica e identidade.</h1>
+
+        <p>
+          Cursos com metodologia prática, acompanhamento e conteúdo direto ao ponto.
+          Do zero à joia finalizada — com acabamento profissional.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#lista-cursos" class="hero-btn primary">
+            <i class="fas fa-play"></i> Ver cursos
+          </a>
+
+          <a href="https://api.whatsapp.com/send?phone=5521981389626&text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20cursos%20da%20Salutiano%20Joias."
+             class="hero-btn secondary" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric">
+            <strong>+120</strong>
+            <span>alunos</span>
+          </div>
+          <div class="metric">
+            <strong>4.9★</strong>
+            <span>avaliação</span>
+          </div>
+          <div class="metric">
+            <strong>Certificado</strong>
+            <span>no final</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <span class="tag"><i class="fas fa-crown"></i> Destaque</span>
+            <h3>Curso: Modelagem em Cera</h3>
+            <p>Domine a técnica essencial para criar peças com fluidez e precisão.</p>
+          </div>
+
+          <div class="hero-card-bottom">
+            <div class="features">
+              <div><i class="fas fa-check"></i> Aulas práticas</div>
+              <div><i class="fas fa-check"></i> Material de apoio</div>
+              <div><i class="fas fa-check"></i> Suporte ao aluno</div>
+              <div><i class="fas fa-check"></i> Certificado</div>
+            </div>
+
+            <button class="buy-main" id="btnMainCourse" type="button">
+              <i class="fab fa-whatsapp"></i> Quero me inscrever
+            </button>
+
+            <small class="note">Vagas limitadas. Atendimento via WhatsApp.</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LISTA -->
+  <section id="lista-cursos" class="courses-section">
+    <div class="courses-wrap">
+      <header class="courses-header">
+        <div>
+          <h2>Cursos disponíveis</h2>
+          <p>Escolha o curso ideal para o seu momento na joalheria.</p>
+        </div>
+
+        <div class="courses-tools">
+          <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input id="searchCourse" type="text" placeholder="Buscar curso...">
+          </div>
+
+          <select id="filterCourse" class="select-box">
+            <option value="all">Todos</option>
+            <option value="iniciante">Iniciante</option>
+            <option value="intermediário">Intermediário</option>
+            <option value="avançado">Avançado</option>
+          </select>
+        </div>
+      </header>
+
+      <section class="courses-grid" id="coursesGrid"></section>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section class="benefits">
+    <div class="benefits-wrap">
+      <header class="benefits-head">
+        <h2>Por que estudar com a Salutiano?</h2>
+        <p>Uma experiência premium do aprendizado ao resultado final.</p>
+      </header>
+
+      <div class="benefits-grid">
+        <article class="benefit-card">
+          <i class="fas fa-hands"></i>
+          <h3>Prática real</h3>
+          <p>Aprenda fazendo, com exercícios e orientação para evoluir rápido.</p>
+        </article>
+
+        <article class="benefit-card">
+          <i class="fas fa-medal"></i>
+          <h3>Acabamento premium</h3>
+          <p>Detalhes e técnicas de finalização para peças profissionais.</p>
+        </article>
+
+        <article class="benefit-card">
+          <i class="fas fa-user-graduate"></i>
+          <h3>Acompanhamento</h3>
+          <p>Suporte ao aluno, com dicas e direcionamento para destravar.</p>
+        </article>
+
+        <article class="benefit-card">
+          <i class="fas fa-certificate"></i>
+          <h3>Certificado</h3>
+          <p>Receba certificado no final para valorizar sua jornada.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="faq-wrap">
+      <header class="faq-head">
+        <h2>Dúvidas Frequentes</h2>
+        <p>Separamos as respostas mais comuns sobre os cursos.</p>
+      </header>
+
+      <div class="faq-list">
+        <button class="faq-q" type="button">
+          <span>Preciso ter experiência para começar?</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-a">Não. Há cursos para iniciantes, com evolução progressiva.</div>
+
+        <button class="faq-q" type="button">
+          <span>Os cursos são presenciais ou online?</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-a">Você pode ter turmas presenciais e também suporte via WhatsApp.</div>
+
+        <button class="faq-q" type="button">
+          <span>O que está incluso na inscrição?</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-a">Conteúdo completo, materiais, exercícios e suporte ao aluno.</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<a href="https://api.whatsapp.com/send?phone=5521981389626" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- MODAL -->
+<section class="modal" id="courseModal" aria-hidden="true">
+  <div class="modal-overlay" data-close-modal></div>
+
+  <div class="modal-card">
+    <button class="modal-close" data-close-modal aria-label="Fechar">
+      <i class="fas fa-times"></i>
+    </button>
+
+    <div class="modal-top">
+      <div class="modal-cover" id="courseCover"></div>
+
+      <div class="modal-info">
+        <span class="modal-level" id="courseLevel"></span>
+        <h3 id="courseTitle">Curso</h3>
+        <p id="courseDesc">Descrição</p>
+
+        <div class="modal-meta">
+          <div><i class="fas fa-clock"></i> <span id="courseDuration"></span></div>
+          <div><i class="fas fa-video"></i> <span id="courseClasses"></span></div>
+          <div><i class="fas fa-certificate"></i> Certificado</div>
+        </div>
+
+        <div class="modal-price">
+          <span>Investimento</span>
+          <strong id="coursePrice">R$ 0,00</strong>
+        </div>
+
+        <button class="modal-buy" id="courseBuyBtn" type="button">
+          <i class="fab fa-whatsapp"></i> Quero me inscrever
+        </button>
+      </div>
+    </div>
+
+    <div class="modal-body">
+      <h4><i class="fas fa-list-check"></i> Conteúdo do curso</h4>
+      <ul id="courseModules"></ul>
+    </div>
+  </div>
+</section>
+
+    <footer class="main-footer">
+        <section class="footer-top">
+            <section class="footer-column">
+                <h3>INFORMAÇÕES</h3>
+                <ul>
+                    <li><a href="#">Sobre Nós</a></li>
+                    <li><a href="#">Nossas Lojas</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-column">
+                <h3>ATENDIMENTO</h3>
+                <ul>
+                    <li><a href="#">Dúvidas Frequentes</a></li>
+                    <li><a href="#">Trocas e Devoluções</a></li>
+                    <li><a href="#">Formas de Pagamento</a></li>
+                    <li><a href="#">Entrega e Frete</a></li>
+                </ul>
+            </section>
+
+            <section class="footer-column">
+                <h3>CONTATO</h3>
+                <ul>
+                    <li><i class="fas fa-phone"></i> (11) 4004-2020</li>
+                    <li><i class="fas fa-envelope"></i> contato@luxjoias.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Av. Paulista, 1000 - São Paulo</li>
+                </ul>
+            </section>
+
+            <section class="footer-column">
+                <h3>REDES SOCIAIS</h3>
+                <section class="social-icons">
+                    <a href="https://www.instagram.com/abnersalutianojoias/ " target="_blank" rel="external"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/abnersalutianojoias/" target="_blank" rel="external"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="https://www.youtube.com/@abnersalutiano49" target="_blank" rel="external"><i class="fab fa-youtube"></i></a>
+                </section>
+            </section>
+        </section>
+
+        <section class="footer-bottom">
+            <p>© 2025 Salutiano Joias. Todos os direitos reservados.</p>
+            <section class="payment-methods">
+                <img src="img/visa%20cartao.png" alt="Visa">
+                <img src="img/mastercard%20cartao.png" alt="Mastercard">
+                <img src="img/elo%20cartao.png" alt="elo">
+                <img src="img/logo%20pix.png" alt="Pix">
+            </section>
+        </section>
+    </footer>
+
+<!-- ✅ JS -->
+<script src="js/script.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/cursos.js"></script>
+</body>
+</html>
